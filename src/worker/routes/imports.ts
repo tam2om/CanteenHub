@@ -474,7 +474,13 @@ app.get('/templates/employees.xlsx', () => {
 
   const notes: CellValue[][] = [
     ['Column', 'Required', 'Accepted values', 'Notes'],
-    ['ID', 'Yes', 'Letters, digits, . _ -', 'The employee identifier. Matched ignoring case.'],
+    [
+      'ID',
+      'Yes',
+      'Letters, digits, . _ -',
+      'The employee identifier, for any Attarat company - e.g. AMCO123, OMCO123, APCO123, ' +
+        'STM-AMCO-123, STM-OMCO-123. Matched ignoring case.',
+    ],
     ['Name', 'Yes', 'Any text', 'Stored exactly as typed.'],
     ['Department', 'No', 'Any text', 'Leading and trailing spaces are trimmed.'],
     ['Section', 'No', 'Any text', 'Leading and trailing spaces are trimmed.'],
